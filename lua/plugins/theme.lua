@@ -1,0 +1,1 @@
+/home/mepasta/.config/omarchy/current/theme/neovim.lua
